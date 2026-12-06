@@ -1,0 +1,98 @@
+# Decap CMS 配置
+# 后台地址：https://aaronhu.qzz.io/admin/
+# 说明文档：docs/decap-setup.md
+
+backend:
+  name: github
+  repo: NopartyStudio/aaronhu
+  branch: main
+  # 同站的 Cloudflare Pages Functions，见 functions/api/auth.js 和 callback.js
+  base_url: https://aaronhu.qzz.io/api
+  auth_endpoint: auth
+
+# 图片上传到哪里、线上用什么路径访问
+media_folder: content/assets/blog
+public_folder: /assets/blog
+
+site_url: https://aaronhu.qzz.io
+display_url: https://aaronhu.qzz.io
+
+locale: zh_Hans
+
+# 只有在本机（localhost）打开后台时才生效，配合 `npx decap-server` 使用
+local_backend: true
+
+# 中文标题默认保留中文作为文件名；想改成纯英文可在文件创建后手动改名
+slug:
+  encoding: unicode
+
+collections:
+  - name: blog
+    label: 博客文章
+    label_singular: 文章
+    folder: content/blog
+    create: true
+    extension: md
+    format: yaml-frontmatter
+    slug: "{{slug}}"
+    summary: "{{title}} · {{date}}"
+    sortable_fields:
+      - field: date
+        default_sort: desc
+      - title
+    fields:
+      - name: title
+        label: 标题
+        widget: string
+
+      - name: description
+        label: 描述（可选）
+        widget: text
+        required: false
+        hint: 文章列表里显示的一句话简介
+
+      - name: date
+        label: 日期
+        widget: datetime
+        date_format: "YYYY-MM-DD"
+        time_format: false
+        format: "YYYY-MM-DD"
+
+      - name: tags
+        label: 标签
+        widget: list
+        required: false
+        default: []
+
+      - name: body
+        label: 正文
+        widget: markdown
+        # raw 在前 = 默认打开 Markdown 源码模式；仍可切换到富文本
+        modes: ["raw", "rich_text"]
+
+  - name: pages
+    label: 页面
+    files:
+      - name: about
+        label: 关于我
+        file: content/about.md
+        fields:
+          - name: eleventyNavigation
+            label: 导航栏设置
+            widget: object
+            collapsed: true
+            hint: 控制顶部导航里的名称和顺序，一般不用改
+            fields:
+              - name: key
+                label: 导航名称
+                widget: string
+                default: 关于我
+              - name: order
+                label: 排序
+                widget: number
+                value_type: int
+                default: 3
+          - name: body
+            label: 正文
+            widget: markdown
+            modes: ["raw", "rich_text"]

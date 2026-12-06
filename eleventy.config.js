@@ -26,7 +26,9 @@ export default async function(eleventyConfig) {
 			"./public/": "/"
 		})
 		.addPassthroughCopy("./content/feed/pretty-atom-feed.xsl")
-		.addPassthroughCopy("./fonts");
+		.addPassthroughCopy("./fonts")
+		// 把原始图片也复制一份到 /assets，方便 Decap CMS 后台预览和直接访问
+		.addPassthroughCopy({ "./content/assets": "/assets" });
 
 	// Run Eleventy when these files change:
 	// https://www.11ty.dev/docs/watch-serve/#add-your-own-watch-targets

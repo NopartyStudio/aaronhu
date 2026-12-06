@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="650" viewBox="0 0 1020 650">
+  <style>
+    text { font-family: 'Noto Sans CJK SC','Noto Sans SC','DejaVu Sans',sans-serif; fill: #0f172a; }
+    .title { font-size: 28px; font-weight: 700; }
+    .sub   { font-size: 18px; fill: #475569; }
+    .lab   { font-size: 18px; font-weight: 600; }
+    .small { font-size: 16px; fill: #475569; }
+    .tag   { font-size: 16px; font-weight: 600; }
+    .ch    { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-size: 27px; font-weight: 700; text-anchor: middle; }
+    .mono  { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-weight: 600; }
+  </style>
+  <rect width="1020" height="650" fill="#ffffff"/>
+<text class="title" x="40" y="48" text-anchor="start">border：既是前缀、又是后缀</text>
+<text class="sub" x="40" y="82" text-anchor="start">以 x = ababa 为例：前缀和后缀能“叠”上多少？</text>
+<rect x="90" y="150" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="114.0" y="183.0" fill="#0f172a">a</text><rect x="144" y="150" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="168.0" y="183.0" fill="#0f172a">b</text><rect x="198" y="150" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="222.0" y="183.0" fill="#0f172a">a</text><rect x="252" y="150" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="276.0" y="183.0" fill="#0f172a">b</text><rect x="306" y="150" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="330.0" y="183.0" fill="#0f172a">a</text>
+<path d="M 90 144 V 130 H 252 V 144" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="tag" x="171.0" y="116" text-anchor="middle" style="fill:#1e40af">前缀 “aba”（长度 3）</text>
+<path d="M 198 198 V 212 H 360 V 198" fill="none" stroke="#d97706" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="tag" x="279.0" y="244" text-anchor="middle" style="fill:#92400e">后缀 “aba”（长度 3）</text>
+<line x1="222" y1="148" x2="222" y2="200" stroke="#7c3aed" stroke-width="3" stroke-dasharray="5 5"/>
+<text class="lab" x="570" y="150" text-anchor="start">定义</text>
+<text class="small" x="570" y="182" text-anchor="start">x 的 border：一个串，既是 x 的真前缀，</text>
+<text class="small" x="570" y="206" text-anchor="start">又是 x 的真后缀。</text>
+<text class="small" x="570" y="252" text-anchor="start" style="fill:#991b1b">“真” = 不能等于 x 本身。</text>
+<text class="lab" x="570" y="300" text-anchor="start">ababa 的 border：</text>
+<text class="small" x="570" y="334" text-anchor="start" style="fill:#1e40af">“aba” 长度 3   ← 最长</text>
+<text class="small" x="570" y="360" text-anchor="start">“a”   长度 1</text>
+<text class="small" x="570" y="386" text-anchor="start">“”    长度 0（空串，永远算）</text>
+<rect x="558" y="414" width="330" height="62" rx="12" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text class="lab" x="578" y="442" text-anchor="start" style="fill:#854d0e">next[5] = 3</text>
+<text class="small" x="578" y="464" text-anchor="start" style="fill:#854d0e">= 最长 border 的长度</text>
+<text class="lab" x="40" y="470" text-anchor="start">哪些 k 能当 border？只有长度 3、1、0 可以。</text>
+<rect x="80" y="520" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="104.0" y="553.0" fill="#0f172a">a</text><rect x="134" y="520" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="158.0" y="553.0" fill="#0f172a">b</text><rect x="188" y="520" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="212.0" y="553.0" fill="#0f172a">a</text><rect x="242" y="520" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="266.0" y="553.0" fill="#0f172a">b</text><rect x="296" y="520" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="320.0" y="553.0" fill="#0f172a">a</text>
+<path d="M 80 514 V 500 H 188 V 514" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 242 568 V 582 H 350 V 568" fill="none" stroke="#d97706" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="tag" x="215.0" y="612" text-anchor="middle" style="fill:#991b1b">k=2：“ab” ≠ “ba”</text>
+<line x1="367" y1="533" x2="389" y2="555" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/><line x1="367" y1="555" x2="389" y2="533" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<rect x="560" y="520" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="584.0" y="553.0" fill="#0f172a">a</text><rect x="614" y="520" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="638.0" y="553.0" fill="#0f172a">b</text><rect x="668" y="520" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="692.0" y="553.0" fill="#0f172a">a</text><rect x="722" y="520" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="746.0" y="553.0" fill="#0f172a">b</text><rect x="776" y="520" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="800.0" y="553.0" fill="#0f172a">a</text>
+<path d="M 560 514 V 500 H 830 V 514" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 560 568 V 582 H 830 V 568" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="tag" x="695.0" y="612" text-anchor="middle" style="fill:#991b1b">k=5：整个串，不算</text>
+<line x1="847" y1="533" x2="869" y2="555" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/><line x1="847" y1="555" x2="869" y2="533" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+</svg>

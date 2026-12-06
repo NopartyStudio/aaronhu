@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="680" viewBox="0 0 1020 680">
+  <style>
+    text { font-family: 'Noto Sans CJK SC','Noto Sans SC','DejaVu Sans',sans-serif; fill: #0f172a; }
+    .title { font-size: 28px; font-weight: 700; }
+    .sub   { font-size: 18px; fill: #475569; }
+    .lab   { font-size: 18px; font-weight: 600; }
+    .small { font-size: 16px; fill: #475569; }
+    .tag   { font-size: 16px; font-weight: 600; }
+    .ch    { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-size: 27px; font-weight: 700; text-anchor: middle; }
+    .mono  { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-weight: 600; }
+  </style>
+  <rect width="1020" height="680" fill="#ffffff"/>
+<text class="title" x="40" y="48" text-anchor="start">暴力匹配：一失败就回起点，已经比过的全部作废</text>
+<text class="sub" x="40" y="82" text-anchor="start">txt = abababac，pat = ababac</text>
+<text class="lab" x="95" y="150" text-anchor="end" style="fill:#475569">txt</text>
+<rect x="150" y="120" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="174.0" y="153.0" fill="#0f172a">a</text><rect x="204" y="120" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="228.0" y="153.0" fill="#0f172a">b</text><rect x="258" y="120" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="282.0" y="153.0" fill="#0f172a">a</text><rect x="312" y="120" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="336.0" y="153.0" fill="#0f172a">b</text><rect x="366" y="120" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="390.0" y="153.0" fill="#0f172a">a</text><rect x="420" y="120" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="444.0" y="153.0" fill="#0f172a">b</text><rect x="474" y="120" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="498.0" y="153.0" fill="#0f172a">a</text><rect x="528" y="120" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="552.0" y="153.0" fill="#0f172a">c</text>
+<text class="lab" x="95" y="270" text-anchor="end" style="fill:#475569">第 1 次</text>
+<rect x="150" y="240" width="48" height="48" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2.4" /><text class="ch" x="174.0" y="273.0" fill="#166534">a</text><rect x="204" y="240" width="48" height="48" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2.4" /><text class="ch" x="228.0" y="273.0" fill="#166534">b</text><rect x="258" y="240" width="48" height="48" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2.4" /><text class="ch" x="282.0" y="273.0" fill="#166534">a</text><rect x="312" y="240" width="48" height="48" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2.4" /><text class="ch" x="336.0" y="273.0" fill="#166534">b</text><rect x="366" y="240" width="48" height="48" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2.4" /><text class="ch" x="390.0" y="273.0" fill="#166534">a</text><rect x="420" y="240" width="48" height="48" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2.4" /><text class="ch" x="444.0" y="273.0" fill="#991b1b">c</text>
+<line x1="421" y1="243" x2="439" y2="261" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/><line x1="421" y1="261" x2="439" y2="243" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<text class="small" x="620" y="258" text-anchor="start">前 5 个都对上，第 6 个 s[6]=b ≠ p[6]=c</text>
+<text class="small" x="620" y="282" text-anchor="start" style="fill:#991b1b">→ 这一轮比了 5 次，全部白费</text>
+<text class="lab" x="95" y="380" text-anchor="end" style="fill:#475569">第 2 次</text>
+<rect x="204" y="350" width="48" height="48" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2.4" /><text class="ch" x="228.0" y="383.0" fill="#991b1b">a</text><rect x="258" y="350" width="48" height="48" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="282.0" y="383.0" fill="#0f172a">b</text><rect x="312" y="350" width="48" height="48" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="336.0" y="383.0" fill="#0f172a">a</text><rect x="366" y="350" width="48" height="48" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="390.0" y="383.0" fill="#0f172a">b</text><rect x="420" y="350" width="48" height="48" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="444.0" y="383.0" fill="#0f172a">a</text><rect x="474" y="350" width="48" height="48" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="498.0" y="383.0" fill="#0f172a">c</text>
+<line x1="235" y1="353" x2="253" y2="371" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/><line x1="235" y1="371" x2="253" y2="353" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<text class="small" x="620" y="368" text-anchor="start">只往右挪 1 格，第 1 个 a 就撞上 b</text>
+<text class="small" x="620" y="392" text-anchor="start">→ 比了 1 次</text>
+<text class="lab" x="95" y="500" text-anchor="end" style="fill:#475569">第 3 次</text>
+<rect x="258" y="470" width="48" height="48" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.4" /><text class="ch" x="282.0" y="503.0" fill="#5b21b6">a</text><rect x="312" y="470" width="48" height="48" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.4" /><text class="ch" x="336.0" y="503.0" fill="#5b21b6">b</text><rect x="366" y="470" width="48" height="48" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.4" /><text class="ch" x="390.0" y="503.0" fill="#5b21b6">a</text><rect x="420" y="470" width="48" height="48" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2.4" /><text class="ch" x="444.0" y="503.0" fill="#166534">b</text><rect x="474" y="470" width="48" height="48" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2.4" /><text class="ch" x="498.0" y="503.0" fill="#166534">a</text><rect x="528" y="470" width="48" height="48" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2.4" /><text class="ch" x="552.0" y="503.0" fill="#166534">c</text>
+<text class="small" x="620" y="482" text-anchor="start" style="fill:#5b21b6">又要重新比紫色的 “aba”</text>
+<text class="small" x="620" y="508" text-anchor="start" style="fill:#5b21b6">——可它第 1 次才刚比过！</text>
+<text class="small" x="620" y="534" text-anchor="start">→ 又比 6 次，成功</text>
+<text class="small" x="40" y="620" text-anchor="start">最坏情况：txt = aaaa…a，pat = aaa…ab，每个起点都要比到最后一位才失败，O(n·m)。</text>
+<text class="lab" x="40" y="650" text-anchor="start" style="fill:#991b1b">问题不在“比得慢”，而在“明明已经知道，却还要重比”。</text>
+</svg>

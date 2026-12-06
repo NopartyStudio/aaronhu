@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="720" viewBox="0 0 1020 720">
+  <style>
+    text { font-family: 'Noto Sans CJK SC','Noto Sans SC','DejaVu Sans',sans-serif; fill: #0f172a; }
+    .title { font-size: 28px; font-weight: 700; }
+    .sub   { font-size: 18px; fill: #475569; }
+    .lab   { font-size: 18px; font-weight: 600; }
+    .small { font-size: 16px; fill: #475569; }
+    .tag   { font-size: 16px; font-weight: 600; }
+    .ch    { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-size: 27px; font-weight: 700; text-anchor: middle; }
+    .mono  { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-weight: 600; }
+  </style>
+  <rect width="1020" height="720" fill="#ffffff"/>
+<text class="title" x="40" y="48" text-anchor="start">求 next：让 pat 自己匹配自己</text>
+<text class="sub" x="40" y="82" text-anchor="start">把 pat 同时当作“模式”和“文本”；文本窗口滑到后缀，看能不能再对上一个字符</text>
+<text class="lab" x="128" y="200" text-anchor="end" style="fill:#1e40af">模式</text>
+<rect x="150" y="170" width="48" height="48" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.4" /><text class="ch" x="174.0" y="203.0" fill="#1e40af">a</text><rect x="204" y="170" width="48" height="48" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.4" /><text class="ch" x="228.0" y="203.0" fill="#1e40af">b</text><rect x="258" y="170" width="48" height="48" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.4" /><text class="ch" x="282.0" y="203.0" fill="#1e40af">a</text><rect x="312" y="170" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="336.0" y="203.0" fill="#0f172a">b</text><rect x="366" y="170" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="390.0" y="203.0" fill="#0f172a">a</text><rect x="420" y="170" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="444.0" y="203.0" fill="#0f172a">c</text>
+<text class="small" x="174" y="242" text-anchor="middle" style="fill:#475569">1</text>
+<text class="small" x="228" y="242" text-anchor="middle" style="fill:#475569">2</text>
+<text class="small" x="282" y="242" text-anchor="middle" style="fill:#475569">3</text>
+<text class="small" x="336" y="242" text-anchor="middle" style="fill:#475569">4</text>
+<text class="small" x="390" y="242" text-anchor="middle" style="fill:#475569">5</text>
+<text class="small" x="444" y="242" text-anchor="middle" style="fill:#475569">6</text>
+<path d="M 150 164 V 150 H 312 V 164" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="tag" x="231.0" y="138" text-anchor="middle" style="fill:#1e40af">p[1..j] = “aba”，j = 3</text>
+<text class="lab" x="128" y="410" text-anchor="end" style="fill:#92400e">文本</text>
+<rect x="150" y="380" width="48" height="48" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2.4" /><text class="ch" x="174.0" y="413.0" fill="#92400e">a</text><rect x="204" y="380" width="48" height="48" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2.4" /><text class="ch" x="228.0" y="413.0" fill="#92400e">b</text><rect x="258" y="380" width="48" height="48" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2.4" /><text class="ch" x="282.0" y="413.0" fill="#92400e">a</text><rect x="312" y="380" width="48" height="48" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="2.4" /><text class="ch" x="336.0" y="413.0" fill="#854d0e">c</text>
+<text class="small" x="174" y="452" text-anchor="middle" style="fill:#475569">3</text>
+<text class="small" x="228" y="452" text-anchor="middle" style="fill:#475569">4</text>
+<text class="small" x="282" y="452" text-anchor="middle" style="fill:#475569">5</text>
+<path d="M 150 428 V 442 H 312 V 428" fill="none" stroke="#d97706" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="tag" x="231.0" y="480" text-anchor="middle" style="fill:#92400e">已匹配：p[3..5]</text>
+<line x1="174" y1="220" x2="174" y2="376" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="228" y1="220" x2="228" y2="376" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="282" y1="220" x2="282" y2="376" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5 5"/>
+<text class="small" x="110" y="290" text-anchor="start" style="fill:#5b21b6">这 3 个字符上下相同</text>
+<line x1="336" y1="220" x2="336" y2="376" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 5"/>
+<line x1="325" y1="288.0" x2="347" y2="310.0" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/><line x1="325" y1="310.0" x2="347" y2="288.0" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<text class="small" x="372" y="315" text-anchor="start" style="fill:#1e40af">p[j+1] = p[4] = b</text>
+<text class="small" x="372" y="343" text-anchor="start" style="fill:#854d0e">p[i]   = p[6] = c</text>
+<text class="tag" x="372" y="371" text-anchor="start" style="fill:#991b1b">不相等，扩展失败</text>
+<line x1="336" y1="500" x2="336" y2="422" stroke="#ca8a04" stroke-width="3" stroke-linecap="round"/><polygon points="326,422 346,422 336,432" fill="#ca8a04"/>
+<text class="small" x="350" y="518" text-anchor="start" style="fill:#854d0e">i = 6，新字符</text>
+<rect x="150" y="540" width="720" height="62" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text class="lab" x="176" y="579" text-anchor="start" style="fill:#991b1b">想从 j=3 扩到 j=4，必须 p[4] == p[6]；现在不等，只能退而求其次。</text>
+<text class="lab" x="40" y="650" text-anchor="start">ne[i] 问的是：以 p[i] 结尾的后缀，最多能和 p 的前缀对上多长？</text>
+<text class="small" x="40" y="682" text-anchor="start">扩展成功就 j+1；失败就沿 border 链退（下一张图），直到能扩展或 j=0。</text>
+</svg>

@@ -1171,3 +1171,13 @@
   }
 
 }
+/* 深色模式补充修正：登录页字标 & 深色图标 */
+@media (prefers-color-scheme: dark) {
+  span[class*="DecapLogoIcon"] svg path[fill="#000"] {
+    fill: #c9d1d9 !important;
+  }
+
+  svg path[fill="#313D3E"] {
+    fill: #8b949e !important;
+  }
+}

@@ -89,6 +89,7 @@ npm start
 | `public/admin/index.html` | 后台页面 |
 | `public/admin/config.yml` | 集合与字段配置 |
 | `public/admin/decap-cms.js` | 本地自托管的 Decap 前端（v3.19.0） |
+| `public/admin/dark.css` | 后台深色主题（跟随系统深色模式） |
 | `functions/api/auth.js` | 跳转 GitHub 授权 |
 | `functions/api/callback.js` | 换取 token 并交还给后台 |
 

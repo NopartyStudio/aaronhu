@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="700" viewBox="0 0 1020 700">
+  <style>
+    text { font-family: 'Noto Sans CJK SC','Noto Sans SC','DejaVu Sans',sans-serif; fill: #0f172a; }
+    .title { font-size: 28px; font-weight: 700; }
+    .sub   { font-size: 18px; fill: #475569; }
+    .lab   { font-size: 18px; font-weight: 600; }
+    .small { font-size: 16px; fill: #475569; }
+    .tag   { font-size: 16px; font-weight: 600; }
+    .ch    { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-size: 27px; font-weight: 700; text-anchor: middle; }
+    .mono  { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-weight: 600; }
+  </style>
+  <rect width="1020" height="700" fill="#ffffff"/>
+<text class="title" x="40" y="48" text-anchor="start">失配后的候选：border 链</text>
+<text class="sub" x="40" y="82" text-anchor="start">x = ababab，最长 border 是 abab；abab 的 border 是 ab；ab 没有非空 border</text>
+<rect x="100" y="96" width="18" height="18" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text class="small" x="126" y="111" text-anchor="start" style="fill:#1e40af">前缀</text>
+<rect x="190" y="96" width="18" height="18" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text class="small" x="216" y="111" text-anchor="start" style="fill:#92400e">后缀</text>
+<rect x="280" y="96" width="18" height="18" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text class="small" x="306" y="111" text-anchor="start" style="fill:#5b21b6">重叠</text>
+<text class="tag" x="82" y="180" text-anchor="end" style="fill:#475569">长度 6：next[6] = 4</text>
+<rect x="100" y="150" width="48" height="48" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.4" /><text class="ch" x="124.0" y="183.0" fill="#1e40af">a</text><rect x="154" y="150" width="48" height="48" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.4" /><text class="ch" x="178.0" y="183.0" fill="#1e40af">b</text><rect x="208" y="150" width="48" height="48" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.4" /><text class="ch" x="232.0" y="183.0" fill="#5b21b6">a</text><rect x="262" y="150" width="48" height="48" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.4" /><text class="ch" x="286.0" y="183.0" fill="#5b21b6">b</text><rect x="316" y="150" width="48" height="48" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2.4" /><text class="ch" x="340.0" y="183.0" fill="#92400e">a</text><rect x="370" y="150" width="48" height="48" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2.4" /><text class="ch" x="394.0" y="183.0" fill="#92400e">b</text>
+<path d="M 100 144 V 130 H 316 V 144" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 208 198 V 212 H 424 V 198" fill="none" stroke="#d97706" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="tag" x="82" y="320" text-anchor="end" style="fill:#475569">长度 4：next[4] = 2</text>
+<rect x="100" y="290" width="48" height="48" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.4" /><text class="ch" x="124.0" y="323.0" fill="#1e40af">a</text><rect x="154" y="290" width="48" height="48" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.4" /><text class="ch" x="178.0" y="323.0" fill="#1e40af">b</text><rect x="208" y="290" width="48" height="48" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2.4" /><text class="ch" x="232.0" y="323.0" fill="#92400e">a</text><rect x="262" y="290" width="48" height="48" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2.4" /><text class="ch" x="286.0" y="323.0" fill="#92400e">b</text>
+<path d="M 100 284 V 270 H 208 V 284" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 208 338 V 352 H 316 V 338" fill="none" stroke="#d97706" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="tag" x="82" y="460" text-anchor="end" style="fill:#475569">长度 2：next[2] = 0</text>
+<rect x="100" y="430" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="124.0" y="463.0" fill="#0f172a">a</text><rect x="154" y="430" width="48" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.4" /><text class="ch" x="178.0" y="463.0" fill="#0f172a">b</text>
+<line x1="470" y1="202" x2="470" y2="272" stroke="#7c3aed" stroke-width="2.5" stroke-linecap="round"/><polygon points="460,272 480,272 470,282" fill="#7c3aed"/>
+<text class="tag" x="484" y="248.0" text-anchor="start" style="fill:#5b21b6">next[6] = 4</text>
+<line x1="470" y1="342" x2="470" y2="412" stroke="#7c3aed" stroke-width="2.5" stroke-linecap="round"/><polygon points="460,412 480,412 470,422" fill="#7c3aed"/>
+<text class="tag" x="484" y="388.0" text-anchor="start" style="fill:#5b21b6">next[4] = 2</text>
+<line x1="470" y1="482" x2="470" y2="522" stroke="#7c3aed" stroke-width="2.5" stroke-linecap="round"/><polygon points="460,522 480,522 470,532" fill="#7c3aed"/>
+<text class="tag" x="484" y="513.0" text-anchor="start" style="fill:#5b21b6">next[2] = 0</text>
+<text class="tag" x="82" y="570" text-anchor="end" style="fill:#475569">长度 0</text>
+<text class="lab" x="110" y="576" text-anchor="start" style="fill:#475569">∅  （没有非空 border，j 归零）</text>
+<text class="lab" x="660" y="150" text-anchor="start">为什么只沿这条链走？</text>
+<text class="small" x="660" y="184" text-anchor="start">• 长度 5、3、1 不是 border：</text>
+<text class="small" x="660" y="208" text-anchor="start">  它们既不是前缀也不是后缀，</text>
+<text class="small" x="660" y="232" text-anchor="start">  试了也白试。</text>
+<text class="small" x="660" y="272" text-anchor="start">• 所有更短的 border，</text>
+<text class="small" x="660" y="296" text-anchor="start">  一定也是当前 border 的 border。</text>
+<text class="small" x="660" y="336" text-anchor="start">• 所以 j = next[j] 一次就跳过</text>
+<text class="small" x="660" y="360" text-anchor="start">  一大堆不可能的位置。</text>
+<rect x="646" y="400" width="330" height="96" rx="12" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text class="small" x="666" y="430" text-anchor="start" style="fill:#991b1b">暴力：k = j-1, j-2, j-3 … 逐个试</text>
+<text class="small" x="666" y="456" text-anchor="start" style="fill:#166534">KMP：j = next[j], next[next[j]] …</text>
+<text class="small" x="666" y="482" text-anchor="start" style="fill:#166534">      沿 border 链跳</text>
+<text class="small" x="40" y="650" text-anchor="start" style="fill:#991b1b">注意：next[j] 一定严格小于 j，所以这条链一定会走到 0，不会死循环。</text>
+</svg>

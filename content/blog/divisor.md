@@ -1,5 +1,6 @@
 ---
 title: 约数与欧几里得算法
+slug: divisor
 description: 介绍约数与欧几里得算法
 date: 2026-08-16
 tags:

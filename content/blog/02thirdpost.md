@@ -1,5 +1,6 @@
 ---
 title: 这是自动生成的垃圾文章
+slug: 02thirdpost
 description: 这是测试 PagesCMS 用的文章
 date: 2026-08-14
 tags:

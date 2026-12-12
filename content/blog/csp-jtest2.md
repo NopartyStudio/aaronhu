@@ -1,5 +1,6 @@
 ---
 title: J2 批改结果归档
+slug: csp-jtest2
 date: 2026-09-10
 tags:
   - OI

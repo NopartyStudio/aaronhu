@@ -1,5 +1,6 @@
 ---
 title: J1 批改结果归档
+slug: csp-jtest1
 date: 2026-08-30
 tags:
   - OI

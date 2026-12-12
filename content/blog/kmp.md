@@ -1,5 +1,6 @@
 ---
 title: KMP 算法笔记
+slug: kmp
 description: 本文详细介绍 KMP 算法，旨在方便复习，理解优先
 date: 2026-12-06
 tags:

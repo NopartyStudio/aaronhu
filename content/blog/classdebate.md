@@ -1,5 +1,6 @@
 ---
 title: 班级辩论素材
+slug: classdebate
 date: 2026-09-26
 tags:
   - 文化

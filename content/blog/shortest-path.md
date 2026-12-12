@@ -1,5 +1,6 @@
 ---
 title: 最短路复习笔记
+slug: shortest-path
 date: 2026-11-15
 tags:
   - OI

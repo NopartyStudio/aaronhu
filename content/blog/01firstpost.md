@@ -1,5 +1,6 @@
 ---
 title: 在嘈杂的世界发出自己的噪音
+slug: 01firstpost
 description: 一篇测试文章
 date: 2026-08-14
 tags:

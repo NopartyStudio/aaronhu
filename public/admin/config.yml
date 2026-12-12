@@ -22,7 +22,7 @@ locale: zh_Hans
 # 只有在本机（localhost）打开后台时才生效，配合 `npx decap-server` 使用
 local_backend: true
 
-# 中文标题默认保留中文作为文件名；想改成纯英文可在文件创建后手动改名
+# 文件名里的中文保留原样（不转成拼音、不做百分号转义）
 slug:
   encoding: unicode
 
@@ -34,7 +34,10 @@ collections:
     create: true
     extension: md
     format: yaml-frontmatter
-    slug: "{{slug}}"
+    # 文件名不再跟标题走，而是用下面「文件名」字段的值
+    slug: "{{fields.slug}}"
+    # 文件名撞车时直接报错提示，而不是默默加 -1
+    slug_collision: reject
     summary: "{{title}} · {{date}}"
     sortable_fields:
       - field: date
@@ -44,6 +47,13 @@ collections:
       - name: title
         label: 标题
         widget: string
+
+      - name: slug
+        label: 文件名（URL）
+        widget: string
+        # 必填：这个值决定文章存成 content/blog/xxx.md，也就是网址 /blog/xxx/
+        pattern: ['^[^/\\:*?"<>|\s]+$', "不能包含空格和 / \\ : * ? \" < > | 这些字符"]
+        hint: 存成 content/blog/**这个值**.md，也就是网址 /blog/这个值/。中文可以直接用。
 
       - name: description
         label: 描述（可选）

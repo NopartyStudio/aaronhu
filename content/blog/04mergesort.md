@@ -1,5 +1,6 @@
 ---
 title: 关于归并排序
+slug: 04mergesort
 description: 本文介绍归并排序
 date: 2026-08-14
 tags:

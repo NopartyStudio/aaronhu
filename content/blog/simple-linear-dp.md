@@ -1,5 +1,6 @@
 ---
 title: 线性 DP 入门
+slug: simple-linear-dp
 description: LIS, LCS 与 最短编辑距离
 date: 2026-08-29
 tags:

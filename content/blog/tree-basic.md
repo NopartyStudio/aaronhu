@@ -1,5 +1,6 @@
 ---
 title: 树的基础概念与性质
+slug: tree-basic
 description: 介绍了树
 date: 2026-08-29
 tags:

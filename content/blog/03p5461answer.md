@@ -1,5 +1,6 @@
 ---
 title: 赦免战俘思路以及题解
+slug: 03p5461answer
 description: 是篇文章讲述了洛谷P5461我的思路以及代码
 date: 2026-08-14
 tags:

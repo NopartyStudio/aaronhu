@@ -1,5 +1,6 @@
 ---
 title: DP 与背包问题
+slug: dp-basic
 description: 粗略的介绍 01 和完全等 DP
 date: 2026-08-25
 tags:

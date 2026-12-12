@@ -1,5 +1,6 @@
 ---
 title: 并查集（Union-Find / DSU）复习笔记
+slug: dsu-introduction
 description: 介绍并查集概念，方便复习
 date: 2026-11-14
 tags:

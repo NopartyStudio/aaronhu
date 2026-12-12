@@ -1,5 +1,6 @@
 ---
 title: 各种质数筛法
+slug: prime
 description: 讲述了各种质数筛法
 date: 2026-08-15
 tags:

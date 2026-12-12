@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 272 205" width="272" height="205"><style>
+.s   {fill:none;stroke:#2b2b2b;stroke-width:1.5;stroke-linecap:round}
+.thin{fill:none;stroke:#9a9a9a;stroke-width:1.1;stroke-dasharray:4 3}
+.th  {fill:none;stroke:#111;stroke-width:2.3;stroke-linecap:round}
+.ag  {fill:none;stroke:#c0392b;stroke-width:1.7}
+.ra  {fill:none;stroke:#2b2b2b;stroke-width:1.2;stroke-linejoin:miter}
+.tk  {stroke:#2b2b2b;stroke-width:1.5;stroke-linecap:round}
+.dot {fill:#2b2b2b}
+.hl  {fill:#c0392b}
+text {font-family:"Noto Serif CJK SC","Noto Serif","DejaVu Serif",serif;font-size:13px;fill:#1b1b1b}
+.lbl {font-family:"Nimbus Roman","Times New Roman","DejaVu Serif",serif;font-style:italic;font-size:14px}
+.sm  {font-size:11px;fill:#555}
+.red {fill:#c0392b;font-size:11.5px}
+</style><rect x="0" y="0" width="272" height="205" fill="#ffffff"/><circle cx="136.0" cy="98.0" r="60.0" class="s"/><line x1="90.0" y1="59.4" x2="188.0" y2="128.0" class="th"/><line x1="178.4" y1="55.6" x2="97.4" y2="144.0" class="th"/><line x1="90.0" y1="59.4" x2="178.4" y2="55.6" class="thin"/><line x1="188.0" y1="128.0" x2="97.4" y2="144.0" class="thin"/><path d="M111.3,74.3 A26,26 0 0 0 116.0,58.3" class="ag"/><path d="M115.0,124.8 A26,26 0 0 1 123.0,139.4" class="ag"/><circle cx="141.7" cy="95.6" r="2.4" class="dot"/><text x="121.7" y="104.6" class="lbl" text-anchor="middle">P</text><text x="75.5" y="52.8" class="lbl" text-anchor="middle">A</text><text x="204.0" y="140.5" class="lbl" text-anchor="middle">B</text><text x="193.0" y="49.0" class="lbl" text-anchor="middle">C</text><text x="83.8" y="159.5" class="lbl" text-anchor="middle">D</text></svg>

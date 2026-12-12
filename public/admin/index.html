@@ -29,6 +29,8 @@
 	<body>
 		<div id="loading">正在加载后台…</div>
 		<script src="./decap-cms.js"></script>
+		<!-- 自定义扩展（批量上传等），只依赖 window.CMS 公开接口 -->
+		<script src="./custom.js"></script>
 		<script>
 			// Decap 挂载后会自己接管页面，这里只负责隐藏占位
 			window.addEventListener("load", () => {

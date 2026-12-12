@@ -106,3 +106,23 @@ collections:
             label: 正文
             widget: markdown
             modes: ["raw", "rich_text"]
+
+  # 独立的小工具，和文章内容无关。批量上传的图片在保存这一项时提交。
+  - name: tools
+    label: 工具
+    files:
+      - name: bulk_upload
+        label: 批量上传图片
+        file: content/_tools/upload.md
+        fields:
+          # 隐藏字段：保住 permalink: false，让这个占位文件不生成网页
+          - name: permalink
+            label: permalink
+            widget: hidden
+            default: false
+          - name: bulk_upload
+            label: 批量上传图片
+            widget: bulk-upload
+            required: false
+            accept: "image/*"
+            hint: 选多张图，点右上角保存后一起提交到 content/assets/blog/；传完可一键复制成 Markdown

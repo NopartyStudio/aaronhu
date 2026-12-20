@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="742" viewBox="0 0 1120 742">
+  <style>
+text { font-family: 'Noto Sans CJK SC','Noto Sans SC','WenQuanYi Micro Hei','DejaVu Sans',sans-serif; fill: #0f172a; }
+.title { font-size: 28px; font-weight: 700; }
+.sub   { font-size: 17px; fill: #475569; }
+.lab   { font-size: 18px; font-weight: 600; }
+.small { font-size: 15px; fill: #475569; }
+.tag   { font-size: 15px; font-weight: 600; }
+.ch    { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-size: 24px; font-weight: 700; text-anchor: middle; }
+.mono  { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-weight: 600; }
+.num   { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-size: 19px; font-weight: 700; text-anchor: middle; }
+  </style>
+  <rect width="1120" height="742" fill="#ffffff"/>
+<text class="title" x="40" y="48" text-anchor="start">字符串哈希：前缀相减，取出任意子串的“指纹”</text>
+<text class="sub" x="40" y="82" text-anchor="start">用十进制帮助理解：s = &quot;12345&quot;；常见代码取 P = 131，直接累加字符的 ASCII 码，并利用 ULL 自然溢出取模。</text>
+<text class="lab" x="78" y="178" text-anchor="end" style="fill:#475569">s</text>
+<text class="small" x="162.0" y="132" text-anchor="middle" style="fill:#64748b">i=1</text>
+<rect x="130" y="144" width="64" height="54" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2.4" />
+<text class="ch" x="162.0" y="180" text-anchor="middle" style="fill:#1e40af">1</text>
+<text class="small" x="240.0" y="132" text-anchor="middle" style="fill:#64748b">i=2</text>
+<rect x="208" y="144" width="64" height="54" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2.4" />
+<text class="ch" x="240.0" y="180" text-anchor="middle" style="fill:#1e40af">2</text>
+<text class="small" x="318.0" y="132" text-anchor="middle" style="fill:#64748b">i=3</text>
+<rect x="286" y="144" width="64" height="54" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2.4" />
+<text class="ch" x="318.0" y="180" text-anchor="middle" style="fill:#1e40af">3</text>
+<text class="small" x="396.0" y="132" text-anchor="middle" style="fill:#64748b">i=4</text>
+<rect x="364" y="144" width="64" height="54" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2.4" />
+<text class="ch" x="396.0" y="180" text-anchor="middle" style="fill:#1e40af">4</text>
+<text class="small" x="474.0" y="132" text-anchor="middle" style="fill:#64748b">i=5</text>
+<rect x="442" y="144" width="64" height="54" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2.4" />
+<text class="ch" x="474.0" y="180" text-anchor="middle" style="fill:#1e40af">5</text>
+<rect x="130" y="214" width="870" height="42" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8" />
+<text class="lab" x="150" y="241" text-anchor="start" style="fill:#0f172a;font-size:17px">递推：h[i] = h[i-1] × 10 + s[i]</text>
+<text class="small" x="600" y="241" text-anchor="start" style="fill:#475569;font-size:16px">例如：h[3] = 12 × 10 + 3 = 123</text>
+<text class="tag" x="130" y="328" text-anchor="end" style="fill:#166534;font-size:15px">前缀哈希</text>
+<rect x="150" y="294" width="122" height="54" rx="10" fill="#ecfdf5" stroke="#16a34a" stroke-width="2.4" />
+<text class="num" x="211.0" y="329" text-anchor="middle" style="fill:#166534;font-size:20px">0</text>
+<text class="small" x="211.0" y="370" text-anchor="middle" style="fill:#64748b">h[0]</text>
+<rect x="295" y="294" width="122" height="54" rx="10" fill="#ecfdf5" stroke="#16a34a" stroke-width="2.4" />
+<text class="num" x="356.0" y="329" text-anchor="middle" style="fill:#166534;font-size:20px">1</text>
+<text class="small" x="356.0" y="370" text-anchor="middle" style="fill:#64748b">h[1]</text>
+<rect x="440" y="294" width="122" height="54" rx="10" fill="#ecfdf5" stroke="#16a34a" stroke-width="2.4" />
+<text class="num" x="501.0" y="329" text-anchor="middle" style="fill:#166534;font-size:20px">12</text>
+<text class="small" x="501.0" y="370" text-anchor="middle" style="fill:#64748b">h[2]</text>
+<rect x="585" y="294" width="122" height="54" rx="10" fill="#ecfdf5" stroke="#16a34a" stroke-width="2.4" />
+<text class="num" x="646.0" y="329" text-anchor="middle" style="fill:#166534;font-size:20px">123</text>
+<text class="small" x="646.0" y="370" text-anchor="middle" style="fill:#64748b">h[3]</text>
+<rect x="730" y="294" width="122" height="54" rx="10" fill="#ecfdf5" stroke="#16a34a" stroke-width="2.4" />
+<text class="num" x="791.0" y="329" text-anchor="middle" style="fill:#166534;font-size:20px">1234</text>
+<text class="small" x="791.0" y="370" text-anchor="middle" style="fill:#64748b">h[4]</text>
+<rect x="875" y="294" width="122" height="54" rx="10" fill="#ecfdf5" stroke="#16a34a" stroke-width="2.4" />
+<text class="num" x="936.0" y="329" text-anchor="middle" style="fill:#166534;font-size:18px">12345</text>
+<text class="small" x="936.0" y="370" text-anchor="middle" style="fill:#64748b">h[5]</text>
+<text class="small" x="40" y="404" text-anchor="start" style="fill:#475569;font-size:14.5px">h[i] 存的是前缀 s[1..i] 的哈希值；h[0] = 0 表示空前缀。</text>
+<rect x="40" y="430" width="1040" height="242" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+<text class="lab" x="64" y="466" text-anchor="start" style="fill:#0f172a;font-size:18px">取子串 s[3..4] = &quot;34&quot;：用 h[4] 减去前面多出来的部分</text>
+<rect x="80" y="486" width="54" height="46" rx="9" fill="#dcfce7" stroke="#16a34a" stroke-width="2.2" />
+<text class="ch" x="107" y="517" text-anchor="middle" style="fill:#166534;font-size:22px">1</text>
+<text class="small" x="107" y="548" text-anchor="middle" style="fill:#64748b;font-size:13px">s[1]</text>
+<rect x="146" y="486" width="54" height="46" rx="9" fill="#dcfce7" stroke="#16a34a" stroke-width="2.2" />
+<text class="ch" x="173" y="517" text-anchor="middle" style="fill:#166534;font-size:22px">2</text>
+<text class="small" x="173" y="548" text-anchor="middle" style="fill:#64748b;font-size:13px">s[2]</text>
+<rect x="212" y="486" width="54" height="46" rx="9" fill="#fef9c3" stroke="#ca8a04" stroke-width="2.2" />
+<text class="ch" x="239" y="517" text-anchor="middle" style="fill:#854d0e;font-size:22px">3</text>
+<text class="small" x="239" y="548" text-anchor="middle" style="fill:#64748b;font-size:13px">s[3]</text>
+<rect x="278" y="486" width="54" height="46" rx="9" fill="#fef9c3" stroke="#ca8a04" stroke-width="2.2" />
+<text class="ch" x="305" y="517" text-anchor="middle" style="fill:#854d0e;font-size:22px">4</text>
+<text class="small" x="305" y="548" text-anchor="middle" style="fill:#64748b;font-size:13px">s[4]</text>
+<rect x="344" y="486" width="54" height="46" rx="9" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.2" />
+<text class="ch" x="371" y="517" text-anchor="middle" style="fill:#475569;font-size:22px">5</text>
+<text class="small" x="371" y="548" text-anchor="middle" style="fill:#64748b;font-size:13px">s[5]</text>
+<text class="mono" x="480" y="506" text-anchor="start" style="fill:#0f172a;font-size:18px">h[4] = 1234</text>
+<text class="mono" x="480" y="542" text-anchor="start" style="fill:#166534;font-size:18px">h[2] × 10² = 12 × 100 = 1200</text>
+<text class="lab" x="480" y="578" text-anchor="start" style="fill:#854d0e;font-size:17px">1234 − 1200 = 34  →  正好是 &quot;34&quot;</text>
+<rect x="64" y="592" width="992" height="58" rx="12" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.8" />
+<text class="lab" x="84" y="616" text-anchor="start" style="fill:#854d0e;font-size:17px">一般公式：get(l, r) = ( h[r] − h[l−1] × p[r−l+1] ) mod M</text>
+<text class="small" x="84" y="640" text-anchor="start" style="fill:#854d0e;font-size:14px">其中 p[k] = base^k mod M，长度 len = r−l+1；减法可能为负，要再取模变成非负。</text>
+<text class="small" x="40" y="710" text-anchor="start" style="fill:#475569;font-size:14.5px">为什么能相减？h[r] = h[l−1] × base^len + H(s[l..r])，把前缀部分整体“挪走”，剩下的就是子串。</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" viewBox="0 0 1120 760">
+  <style>
+text { font-family: 'Noto Sans CJK SC','Noto Sans SC','WenQuanYi Micro Hei','DejaVu Sans',sans-serif; fill: #0f172a; }
+.title { font-size: 28px; font-weight: 700; }
+.sub   { font-size: 17px; fill: #475569; }
+.lab   { font-size: 18px; font-weight: 600; }
+.small { font-size: 15px; fill: #475569; }
+.tag   { font-size: 15px; font-weight: 600; }
+.ch    { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-size: 24px; font-weight: 700; text-anchor: middle; }
+.mono  { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-weight: 600; }
+.num   { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-size: 19px; font-weight: 700; text-anchor: middle; }
+  </style>
+  <rect width="1120" height="760" fill="#ffffff"/>
+<text class="title" x="40" y="48" text-anchor="start">字符串四件套：一张图看懂它们的关系</text>
+<text class="sub" x="40" y="82" text-anchor="start">四个算法都在回答不同的问题，但背后的共同思想只有一个：不要重复比较已经知道的信息。</text>
+<rect x="40" y="110" width="500" height="208" rx="16" fill="#eff6ff" stroke="#3b82f6" stroke-width="2.2" />
+<rect x="40" y="110" width="500" height="44" rx="16" fill="#eff6ff" stroke="#3b82f6" stroke-width="2.2" />
+<rect x="40" y="138" width="500" height="16" fill="#eff6ff"/>
+<line x1="40" y1="154" x2="540" y2="154" stroke="#3b82f6" stroke-width="1.6" stroke-linecap="round"/>
+<text class="lab" x="60" y="141" text-anchor="start" style="fill:#1d4ed8;font-size:21px">① 字符串哈希</text>
+<text class="small" x="62" y="188" text-anchor="start" style="fill:#0f172a;font-size:15.5px">解决：两段子串相等吗？怎么快速比较？</text>
+<text class="small" x="62" y="220" text-anchor="start" style="fill:#0f172a;font-size:15.5px">办法：把字符串变成一个数（前缀哈希）</text>
+<text class="small" x="62" y="252" text-anchor="start" style="fill:#0f172a;font-size:15.5px">复杂度：O(n) 预处理，O(1) 查询</text>
+<text class="small" x="62" y="284" text-anchor="start" style="fill:#b45309;font-size:15.5px">特点：概率算法，可能有哈希碰撞</text>
+<rect x="580" y="110" width="500" height="208" rx="16" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2.2" />
+<rect x="580" y="110" width="500" height="44" rx="16" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2.2" />
+<rect x="580" y="138" width="500" height="16" fill="#f5f3ff"/>
+<line x1="580" y1="154" x2="1080" y2="154" stroke="#8b5cf6" stroke-width="1.6" stroke-linecap="round"/>
+<text class="lab" x="600" y="141" text-anchor="start" style="fill:#6d28d9;font-size:21px">② 字典树 Trie</text>
+<text class="small" x="602" y="188" text-anchor="start" style="fill:#0f172a;font-size:15.5px">解决：集合里有没有？多少串以 p 开头？</text>
+<text class="small" x="602" y="220" text-anchor="start" style="fill:#0f172a;font-size:15.5px">办法：公共前缀共用同一条树上的路</text>
+<text class="small" x="602" y="252" text-anchor="start" style="fill:#0f172a;font-size:15.5px">复杂度：每次操作 O(L)，L 为串长</text>
+<text class="small" x="602" y="284" text-anchor="start" style="fill:#15803d;font-size:15.5px">特点：精确、无碰撞，天然支持前缀</text>
+<rect x="40" y="345" width="500" height="208" rx="16" fill="#f0fdf4" stroke="#22c55e" stroke-width="2.2" />
+<rect x="40" y="345" width="500" height="44" rx="16" fill="#f0fdf4" stroke="#22c55e" stroke-width="2.2" />
+<rect x="40" y="373" width="500" height="16" fill="#f0fdf4"/>
+<line x1="40" y1="389" x2="540" y2="389" stroke="#22c55e" stroke-width="1.6" stroke-linecap="round"/>
+<text class="lab" x="60" y="376" text-anchor="start" style="fill:#15803d;font-size:21px">③ Manacher（马拉车）</text>
+<text class="small" x="62" y="423" text-anchor="start" style="fill:#0f172a;font-size:15.5px">解决：最长回文子串 / 每个中心的半径</text>
+<text class="small" x="62" y="455" text-anchor="start" style="fill:#0f172a;font-size:15.5px">办法：维护最靠右回文区间，镜像半径直接抄</text>
+<text class="small" x="62" y="487" text-anchor="start" style="fill:#0f172a;font-size:15.5px">复杂度：O(n)</text>
+<text class="small" x="62" y="519" text-anchor="start" style="fill:#15803d;font-size:15.5px">关键：只往右扩，总扩展次数 O(n)</text>
+<rect x="580" y="345" width="500" height="208" rx="16" fill="#fff7ed" stroke="#f97316" stroke-width="2.2" />
+<rect x="580" y="345" width="500" height="44" rx="16" fill="#fff7ed" stroke="#f97316" stroke-width="2.2" />
+<rect x="580" y="373" width="500" height="16" fill="#fff7ed"/>
+<line x1="580" y1="389" x2="1080" y2="389" stroke="#f97316" stroke-width="1.6" stroke-linecap="round"/>
+<text class="lab" x="600" y="376" text-anchor="start" style="fill:#c2410c;font-size:21px">④ 最小表示法</text>
+<text class="small" x="602" y="423" text-anchor="start" style="fill:#0f172a;font-size:15.5px">解决：循环移位中字典序最小的是哪个</text>
+<text class="small" x="602" y="455" text-anchor="start" style="fill:#0f172a;font-size:15.5px">办法：复制一倍破环，双指针比较 k 位</text>
+<text class="small" x="602" y="487" text-anchor="start" style="fill:#0f172a;font-size:15.5px">复杂度：O(n)</text>
+<text class="small" x="602" y="519" text-anchor="start" style="fill:#c2410c;font-size:15.5px">关键：失配一次，淘汰连续 k+1 个起点</text>
+<rect x="40" y="580" width="1040" height="150" rx="16" fill="#fffbeb" stroke="#ca8a04" stroke-width="2.2" />
+<text class="lab" x="64" y="614" text-anchor="start" style="fill:#854d0e;font-size:20px">共同思想：不重复比较已经知道的信息</text>
+<text class="small" x="64" y="646" text-anchor="start" style="fill:#713f12;font-size:15.5px">哈希复用前缀值  ·  Trie 复用公共前缀  ·  Manacher 复用镜像半径  ·  最小表示法一次淘汰 k+1 个候选  ·  KMP 复用 border</text>
+<text class="small" x="64" y="678" text-anchor="start" style="fill:#713f12;font-size:15px">联系 1：哈希 + 二分可以判断回文、比较循环串（O(n log n)，有概率）；Manacher / 最小表示法给出精确的 O(n) 专门做法。</text>
+<text class="small" x="64" y="706" text-anchor="start" style="fill:#713f12;font-size:15px">联系 2：Trie + KMP 的失配思想 = AC 自动机；Manacher 与扩展 KMP（Z 函数）都维护加速盒子 [l, r]。</text>
+</svg>

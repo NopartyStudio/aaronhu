@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700">
+  <style>
+text { font-family: 'Noto Sans CJK SC','Noto Sans SC','WenQuanYi Micro Hei','DejaVu Sans',sans-serif; fill: #0f172a; }
+.title { font-size: 28px; font-weight: 700; }
+.sub   { font-size: 17px; fill: #475569; }
+.lab   { font-size: 18px; font-weight: 600; }
+.small { font-size: 15px; fill: #475569; }
+.tag   { font-size: 15px; font-weight: 600; }
+.ch    { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-size: 24px; font-weight: 700; text-anchor: middle; }
+.mono  { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-weight: 600; }
+.num   { font-family: 'DejaVu Sans Mono','Noto Sans Mono CJK SC',monospace; font-size: 19px; font-weight: 700; text-anchor: middle; }
+  </style>
+  <rect width="1120" height="700" fill="#ffffff"/>
+<text class="title" x="40" y="48" text-anchor="start">字典树（Trie）：公共前缀只存一次</text>
+<text class="sub" x="40" y="82" text-anchor="start">依次插入 cat、car、care、dog；每个节点代表一个前缀，黄底双圈表示“这里是一个单词的结尾”。</text>
+<line x1="410" y1="118" x2="285" y2="225" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+<circle cx="345.0" cy="173.6" r="13" fill="#ffffff"/>
+<text class="mono" x="345.0" y="178.6" text-anchor="middle" style="fill:#1e40af;font-size:17px">c</text>
+<line x1="410" y1="118" x2="560" y2="225" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round"/>
+<circle cx="488.0" cy="173.6" r="13" fill="#ffffff"/>
+<text class="mono" x="488.0" y="178.6" text-anchor="middle" style="fill:#475569;font-size:17px">d</text>
+<line x1="285" y1="225" x2="215" y2="335" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+<circle cx="248.6" cy="282.2" r="13" fill="#ffffff"/>
+<text class="mono" x="248.6" y="287.2" text-anchor="middle" style="fill:#1e40af;font-size:17px">a</text>
+<line x1="215" y1="335" x2="105" y2="465" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round"/>
+<circle cx="157.8" cy="402.6" r="13" fill="#ffffff"/>
+<text class="mono" x="157.8" y="407.6" text-anchor="middle" style="fill:#475569;font-size:17px">t</text>
+<line x1="215" y1="335" x2="320" y2="465" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+<circle cx="269.6" cy="402.6" r="13" fill="#ffffff"/>
+<text class="mono" x="269.6" y="407.6" text-anchor="middle" style="fill:#1e40af;font-size:17px">r</text>
+<line x1="320" y1="465" x2="320" y2="590" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+<circle cx="320.0" cy="530.0" r="13" fill="#ffffff"/>
+<text class="mono" x="320.0" y="535.0" text-anchor="middle" style="fill:#1e40af;font-size:17px">e</text>
+<line x1="560" y1="225" x2="560" y2="335" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round"/>
+<circle cx="560.0" cy="282.2" r="13" fill="#ffffff"/>
+<text class="mono" x="560.0" y="287.2" text-anchor="middle" style="fill:#475569;font-size:17px">o</text>
+<line x1="560" y1="335" x2="560" y2="465" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round"/>
+<circle cx="560.0" cy="402.6" r="13" fill="#ffffff"/>
+<text class="mono" x="560.0" y="407.6" text-anchor="middle" style="fill:#475569;font-size:17px">g</text>
+<ellipse cx="410" cy="118" rx="44" ry="25" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.4"/>
+<text class="lab" x="410" y="124" text-anchor="middle" style="fill:#334155;font-size:16px">根 0</text>
+<ellipse cx="285" cy="225" rx="44" ry="25" fill="#dbeafe" stroke="#2563eb" stroke-width="2.4"/>
+<text class="mono" x="285" y="231" text-anchor="middle" style="fill:#1e40af;font-size:18px">c</text>
+<ellipse cx="560" cy="225" rx="44" ry="25" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.4"/>
+<text class="mono" x="560" y="231" text-anchor="middle" style="fill:#334155;font-size:18px">d</text>
+<ellipse cx="215" cy="335" rx="44" ry="25" fill="#dbeafe" stroke="#2563eb" stroke-width="2.4"/>
+<text class="mono" x="215" y="341" text-anchor="middle" style="fill:#1e40af;font-size:18px">ca</text>
+<ellipse cx="560" cy="335" rx="44" ry="25" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.4"/>
+<text class="mono" x="560" y="341" text-anchor="middle" style="fill:#334155;font-size:18px">do</text>
+<ellipse cx="105" cy="465" rx="44" ry="26" fill="#fef9c3" stroke="#ca8a04" stroke-width="3.2"/>
+<ellipse cx="105" cy="465" rx="39" ry="21" fill="none" stroke="#ca8a04" stroke-width="1.4"/>
+<text class="mono" x="105" y="471" text-anchor="middle" style="fill:#854d0e;font-size:18px">cat</text>
+<ellipse cx="320" cy="465" rx="44" ry="26" fill="#fef9c3" stroke="#ca8a04" stroke-width="3.2"/>
+<ellipse cx="320" cy="465" rx="39" ry="21" fill="none" stroke="#ca8a04" stroke-width="1.4"/>
+<text class="mono" x="320" y="471" text-anchor="middle" style="fill:#854d0e;font-size:18px">car</text>
+<ellipse cx="320" cy="590" rx="44" ry="26" fill="#fef9c3" stroke="#ca8a04" stroke-width="3.2"/>
+<ellipse cx="320" cy="590" rx="39" ry="21" fill="none" stroke="#ca8a04" stroke-width="1.4"/>
+<text class="mono" x="320" y="596" text-anchor="middle" style="fill:#854d0e;font-size:18px">care</text>
+<ellipse cx="560" cy="465" rx="44" ry="26" fill="#fef9c3" stroke="#ca8a04" stroke-width="3.2"/>
+<ellipse cx="560" cy="465" rx="39" ry="21" fill="none" stroke="#ca8a04" stroke-width="1.4"/>
+<text class="mono" x="560" y="471" text-anchor="middle" style="fill:#854d0e;font-size:18px">dog</text>
+<rect x="742" y="110" width="338" height="538" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+<text class="lab" x="762" y="146" text-anchor="start" style="fill:#0f172a;font-size:18px">怎么看这棵树</text>
+<text class="small" x="762" y="172" text-anchor="start" style="fill:#334155;font-size:15px">• 根节点 = 空串，编号为 0</text>
+<text class="small" x="762" y="198" text-anchor="start" style="fill:#334155;font-size:15px">• 边上的字母 = 往下读到的字符</text>
+<text class="small" x="762" y="224" text-anchor="start" style="fill:#334155;font-size:15px">• 节点 = 从根走到这里的那个前缀</text>
+<text class="small" x="762" y="250" text-anchor="start" style="fill:#854d0e;font-size:15px">• 黄底双圈 = 某个单词在这里结束</text>
+<text class="lab" x="762" y="302" text-anchor="start" style="fill:#0f172a;font-size:18px">插入对比</text>
+<text class="small" x="762" y="328" text-anchor="start" style="fill:#334155;font-size:15px">cat、car、care 都经过 根→c→ca，</text>
+<text class="small" x="762" y="354" text-anchor="start" style="fill:#334155;font-size:15px">公共前缀 ca 只存一次；</text>
+<text class="small" x="762" y="380" text-anchor="start" style="fill:#334155;font-size:15px">到 ca 后才分叉：t / r / r→e。</text>
+<text class="lab" x="762" y="432" text-anchor="start" style="fill:#0f172a;font-size:18px">怎么查询</text>
+<text class="small" x="762" y="458" text-anchor="start" style="fill:#334155;font-size:15px">• 查单词 &quot;car&quot;：沿 c→a→r 走 3 步，</text>
+<text class="small" x="762" y="484" text-anchor="start" style="fill:#334155;font-size:15px">  到终点看有没有“词尾”标记。</text>
+<text class="small" x="762" y="510" text-anchor="start" style="fill:#334155;font-size:15px">• 查前缀 &quot;ca&quot;：走到 ca 节点，</text>
+<text class="small" x="762" y="536" text-anchor="start" style="fill:#334155;font-size:15px">  它下面挂着 cat、car、care 三个词。</text>
+<text class="lab" x="762" y="588" text-anchor="start" style="fill:#0f172a;font-size:18px">复杂度</text>
+<text class="small" x="762" y="614" text-anchor="start" style="fill:#15803d;font-size:15px">每次操作只走 O(L) 步，与单词总数无关。</text>
+<text class="small" x="40" y="674" text-anchor="start" style="fill:#475569;font-size:15px">提示：前缀 &quot;car&quot; 本身是单词，同时也是 &quot;care&quot; 的前缀——所以“走到节点”不等于“单词存在”，必须看词尾标记。</text>
+</svg>
